@@ -17,6 +17,9 @@
 * 02/03/2025 [House Democrats](/org/house_democrats/) - [The House Hot Sheet for Week 4 of the 2025 Legislative Session – Washington State House Democrats](https://housedemocrats.wa.gov/blog/2025/02/03/the-house-hot-sheet-for-week-4-of-the-2025-legislative-session/#:~:text=HB%201338)
 * 01/31/2025 [House Republicans](/org/house_republicans/) - [The Week Ahead: Feb. 3-7, 2025 | Washington State House Republicans](https://houserepublicans.wa.gov/week/the-week-ahead-feb-3-7-2025/#:~:text=HB%201338)
 * 01/27/2025 [Washington St Pta](/org/washington_st_pta/) - [Big 3 bills heard in Senate Ed, Special Education bills to be heard this week - WSPTA](https://www.wastatepta.org/2025session-week3/#:~:text=HB%201338)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 4](https://www.rainydayrecess.org/2230213/episodes/16557669-big-3-briefing-week-4#:~:text=HB%201338)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 5 - A Marathon, Not a Sprint](https://www.rainydayrecess.org/2230213/episodes/16591581-big-3-briefing-week-5-a-marathon-not-a-sprint#:~:text=HB%201338)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 8 - Bloodbath](https://www.rainydayrecess.org/2230213/episodes/16733867-big-3-briefing-week-8-bloodbath#:~:text=HB%201338)
 
 ## Meetings
 ### Mon 02/03 04:00 PM - Appropriations (APP): HB 1338 School operating costs

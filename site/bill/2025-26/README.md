@@ -6,21 +6,21 @@
 ## Upcoming hearings
 
 ## Heard bills
-* [SB 6346](sb/6346) - Tax on millionaires 159📰 31874👍 178237👎 716❓ - C 238 L 26
+* [SB 6346](sb/6346) - Tax on millionaires 160📰 31874👍 178237👎 716❓ - C 238 L 26
 * [SB 5798](sb/5798) - Property tax 25📰 2169👍 43170👎 161❓ - SWays & Means
 * [SB 5974](sb/5974) - Local law enforcement 38📰 5340👍 30670👎 52❓ - C 258 L 26
 * [HB 1217](hb/1217) - Residential tenants 120📰 17685👍 12044👎 161❓ - C 209 L 25
-* [HB 1163](hb/1163) - Firearm purchase 53📰 3096👍 19787👎 22❓ - C 370 L 25
+* [HB 1163](hb/1163) - Firearm purchase 54📰 3096👍 19787👎 22❓ - C 370 L 25
 * [HB 1921](hb/1921) - Transportation revenue 17📰 239👍 19927👎 57❓ - HTransportation
-* [SB 5855](sb/5855) - Law enf. face coverings 79📰 16230👍 3642👎 52❓ - C 115 L 26
-* [HB 2049](hb/2049) - K-12 education funding 59📰 2226👍 17098👎 64❓ - C 404 L 25
+* [SB 5855](sb/5855) - Law enf. face coverings 80📰 16230👍 3642👎 52❓ - C 115 L 26
+* [HB 2049](hb/2049) - K-12 education funding 60📰 2226👍 17098👎 64❓ - C 404 L 25
 * [SB 5098](sb/5098) - Weapons in certain areas 46📰 3388👍 13172👎 15❓ - SRules 3
 * [HB 1531](hb/1531) - Communicable disease 15📰 738👍 14794👎 35❓ - C 105 L 25
 * [HB 2100](hb/2100) - Enacting an excise tax on large operating companies on the amount of payroll expenses above the minimum wage threshold of the additional medicare tax to fund services to benefit Washingtonians and establishing the Well Washington fund account. 20📰 2545👍 12843👎 18❓ - HFinance
 * [SB 5797](sb/5797) - Intangible assets tax 28📰 5760👍 8365👎 24❓ - SWays & Means
 * [SB 5796](sb/5796) - Payroll expense tax 15📰 5335👍 8180👎 21❓ - SWays & Means
 * [HB 1296](hb/1296) - Public education system 91📰 3491👍 9564👎 11❓ - C 369 L 25
-* [SB 5192](sb/5192) - School district materials 61📰 8852👍 4165👎 16❓ - C 334 L 25
+* [SB 5192](sb/5192) - School district materials 67📰 8852👍 4165👎 16❓ - C 334 L 25
 * [HB 1334](hb/1334) - Property tax revenue growth 12📰 138👍 12173👎 50❓ - HFinance
 * [SB 5973](sb/5973) - Initiatives and referenda 16📰 1190👍 10551👎 13❓ - SRules X
 * [HB 2210](hb/2210) - Local government elections 2📰 6081👍 5070👎 16❓ - HRules R
@@ -31,7 +31,7 @@
 * [SB 5123](sb/5123) - Discrimination in schools 26📰 2396👍 7494👎 4❓ - SRules X
 * [SB 5998](sb/5998) - Operating budget, supp. 14📰 123👍 8755👎 267❓ - C 268 L 26
 * [SB 5181](sb/5181) - Parents rights in education 53📰 2078👍 6911👎 17❓ - SRules X
-* [SB 5263](sb/5263) - Special education funding 52📰 8410👍 291👎 23❓ - C 368 L 25
+* [SB 5263](sb/5263) - Special education funding 59📰 8410👍 291👎 23❓ - C 368 L 25
 * [SB 5222](sb/5222) - Residential tenants 21📰 5034👍 3606👎 56❓ - SWays & Means
 * [SB 5382](sb/5382) - Ballot measure petitions 18📰 1898👍 6607👎 12❓ - SWays & Means
 * [HB 2046](hb/2046) - Intangible assets tax 8📰 5065👍 3161👎 9❓ - HFinance
@@ -43,7 +43,7 @@
 * [HB 1710](hb/1710) - Voting rights act compliance 12📰 1572👍 5352👎 11❓ - C 211 L 26
 * [SB 5814](sb/5814) - Excise taxes 68📰 306👍 6415👎 27❓ - C 422 L 25
 * [SB 5813](sb/5813) - Tax rates/cap. gains, estate 32📰 709👍 5911👎 9❓ - C 421 L 25
-* [HB 2105](hb/2105) - Immigrant workers 34📰 3347👍 3163👎 9❓ - C 240 L 26
+* [HB 2105](hb/2105) - Immigrant workers 35📰 3347👍 3163👎 9❓ - C 240 L 26
 * [HB 1232](hb/1232) - Private detention facilities 18📰 4402👍 2018👎 8❓ - C 235 L 25
 * [SB 5179](sb/5179) - Education complaint process 16📰 731👍 5582👎 6❓ - SRules X
 * [SB 5794](sb/5794) - Tax preferences 37📰 3608👍 2684👎 22❓ - C 423 L 25
@@ -54,11 +54,11 @@
 * [SB 5726](sb/5726) - Transportation revenue 8📰 249👍 5793👎 15❓ - STransportation
 * [SB 5186](sb/5186) - School district fac. funding 19📰 3119👍 2693👎 8❓ - SRules X
 * [HB 2015](hb/2015) - Public safety funding 44📰 137👍 5660👎 12❓ - C 350 L 25
-* [SB 5187](sb/5187) - Student transportation 17📰 5149👍 640👎 7❓ - SWays & Means
+* [SB 5187](sb/5187) - Student transportation 19📰 5149👍 640👎 7❓ - SWays & Means
 * [HB 1750](hb/1750) - Voting rights act claims 12📰 1325👍 4462👎 1❓ - C 215 L 26
 * [HB 2289](hb/2289) - Operating budget, supp. 9📰 209👍 5107👎 404❓ - HRules R
 * [SB 6081](sb/6081) - Government record privacy 7📰 3648👍 1887👎 4❓ - C 56 L 26
-* [HB 2515](hb/2515) - Large energy use facilities 20📰 2985👍 2319👎 48❓ - HRules 3C
+* [HB 2515](hb/2515) - Large energy use facilities 21📰 2985👍 2319👎 48❓ - HRules 3C
 * [SB 6182](sb/6182) - Abortion savings program 13📰 1437👍 3825👎 10❓ - C 228 L 26
 * [HB 2579](hb/2579) - Public media grants 3📰 4130👍 1135👎 3❓ - HTech, Econ Dev
 * [SB 6294](sb/6294) - Local government fund use 1📰 507👍 4663👎 8❓ - SWays & Means
@@ -87,7 +87,7 @@
 * [HB 1462](hb/1462) - Hydrofluorocarbons 6📰 1247👍 2866👎 16❓ - C 313 L 25
 * [HB 2034](hb/2034) - LEOFF 1 restatement 5📰 34👍 3410👎 312❓ - C 261 L 26
 * [HB 1607](hb/1607) - Recycling & waste reduction 10📰 1871👍 1862👎 10❓ - HRules R
-* [HB 1338](hb/1338) - School operating costs 9📰 2515👍 1223👎 4❓ - HRules X
+* [HB 1338](hb/1338) - School operating costs 12📰 2515👍 1223👎 4❓ - HRules X
 * [HB 1677](hb/1677) - Postsecondary/med. abortion 1📰 887👍 2793👎 0❓ - HPostsec Ed & W
 * [HB 1409](hb/1409) - Clean fuels program 17📰 1002👍 2662👎 13❓ - C 319 L 25
 * [SB 5826](sb/5826) - Concerning access at public postsecondary educational institutions to medication abortion. 3📰 550👍 3088👎 2❓ - SWays & Means
@@ -110,7 +110,7 @@
 * [SB 5947](sb/5947) - Establishing the Washington health care board. 8📰 2459👍 825👎 3❓ - SRules 3
 * [SB 5085](sb/5085) - Closed retirement plans 5📰 2696👍 554👎 28❓ - SWays & Means
 * [HB 1938](hb/1938) - State flag redesign 7📰 90👍 3137👎 4❓ - HState Govt & T
-* [SB 6002](sb/6002) - Driver privacy 53📰 2328👍 676👎 217❓ - C 239 L 26
+* [SB 6002](sb/6002) - Driver privacy 54📰 2328👍 676👎 217❓ - C 239 L 26
 * [HB 1974](hb/1974) - Land banking authorities 8📰 358👍 2844👎 3❓ - C 233 L 26
 * [SB 5517](sb/5517) - School staff salary alloc. 2683👍 479👎 31❓ - SEL/K-12
 * [HB 1339](hb/1339) - Even-numbered year elections 3📰 708👍 2479👎 2❓ - HRules X
@@ -123,7 +123,7 @@
 * [SB 5469](sb/5469) - Rental housing market 22📰 845👍 2269👎 6❓ - SRules X
 * [SB 5292](sb/5292) - Family & medical leave rates 6📰 283👍 2805👎 14❓ - C 104 L 26
 * [SB 5321](sb/5321) - Postsecondary/med. abortion 8📰 804👍 2293👎 2❓ - SWays & Means
-* [SB 5184](sb/5184) - Minimum parking requirements 63📰 1999👍 1073👎 16❓ - C 204 L 25
+* [SB 5184](sb/5184) - Minimum parking requirements 64📰 1999👍 1073👎 16❓ - C 204 L 25
 * [HB 2442](hb/2442) - Local government fund use 9📰 845👍 2225👎 5❓ - C 221 L 26
 * [HB 1497](hb/1497) - Waste material management 3📰 1624👍 1441👎 8❓ - C 314 L 25
 * [SB 5148](sb/5148) - GMA housing element 24📰 1492👍 1555👎 15❓ - C 269 L 25
@@ -250,7 +250,7 @@
 * [HB 1398](hb/1398) - Adult family home arb. 1826👍 6👎 37❓ - HApprops
 * [SB 5387](sb/5387) - Corp practice of health care 7📰 873👍 964👎 28❓ - SRules X
 * [SB 5581](sb/5581) - Safe system approach strat. 2📰 539👍 1314👎 9❓ - SRules 3
-* [SB 6231](sb/6231) - Data center tax exemptions 10📰 264👍 1584👎 0❓ - C 266 L 26
+* [SB 6231](sb/6231) - Data center tax exemptions 11📰 264👍 1584👎 0❓ - C 266 L 26
 * [SB 5101](sb/5101) - Worker leave/hate crimes 11📰 294👍 1542👎 10❓ - C 375 L 25
 * [HB 1458](hb/1458) - Embodied carbon/buildings 2📰 365👍 1474👎 6❓ - HApprops
 * [SB 5595](sb/5595) - Shared streets 5📰 944👍 897👎 2❓ - C 300 L 25
@@ -318,7 +318,7 @@
 * [HB 2411](hb/2411) - Shared leave 270👍 1233👎 1❓ - C 241 L 26
 * [SB 5121](sb/5121) - Fertility-related services 3📰 623👍 875👎 5❓ - SWays & Means
 * [HB 1393](hb/1393) - Commencement/cultural exp. 4📰 29👍 1469👎 1❓ - C 88 L 25
-* [HB 1310](hb/1310) - Special education funding 6📰 1128👍 365👎 0❓ - HApprops
+* [HB 1310](hb/1310) - Special education funding 9📰 1128👍 365👎 0❓ - HApprops
 * [SB 5390](sb/5390) - Access to recreation sites 10📰 112👍 1368👎 13❓ - C 323 L 25
 * [HB 2421](hb/2421) - Tires/6PPD and substitutes 6📰 949👍 532👎 6❓ - HRules R
 * [HB 2664](hb/2664) - Unlawful detainer notices 1📰 1451👍 24👎 8❓ - C 144 L 26
@@ -334,7 +334,7 @@
 * [HB 1485](hb/1485) - Services and activities fees 1📰 675👍 779👎 4❓ - HApprops
 * [SB 6148](sb/6148) - RTA bond issues maximum term 9📰 272👍 1181👎 5❓ - SRules 3
 * [HB 1483](hb/1483) - Digital electronics/repair 21📰 1441👍 8👎 3❓ - C 353 L 25
-* [SB 6355](sb/6355) - Electric transmission system 6📰 610👍 831👎 6❓ - C 249 L 26
+* [SB 6355](sb/6355) - Electric transmission system 7📰 610👍 831👎 6❓ - C 249 L 26
 * [SB 5103](sb/5103) - Expediting review of sentences when there exists a pending deportation proceeding. 8📰 419👍 1025👎 0❓ - SRules X
 * [HB 1146](hb/1146) - Voting in jails, hospitals 1📰 537👍 901👎 5❓ - HApprops
 * [HB 2684](hb/2684) - Business enterprise cert. 1📰 181👍 1260👎 0❓ - HRules R
@@ -375,11 +375,11 @@
 * [SB 5080](sb/5080) - Financial education 4📰 101👍 1203👎 1❓ - SEL/K-12
 * [HB 1930](hb/1930) - Fish and wildlife commission 1📰 1162👍 133👎 7❓ - HAg&Nr
 * [SB 6094](sb/6094) - Pediatric transitional care 1📰 546👍 751👎 2❓ - SWays & Means
-* [HB 2050](hb/2050) - K-12 savings & efficiencies 3📰 19👍 1266👎 12❓ - C 405 L 25
+* [HB 2050](hb/2050) - K-12 savings & efficiencies 4📰 19👍 1266👎 12❓ - C 405 L 25
 * [HB 1524](hb/1524) - Isolated employees 5📰 89👍 1203👎 3❓ - C 47 L 25
 * [SB 6184](sb/6184) - Office of homeless youth 1📰 61👍 1231👎 0❓ - SRules 3
 * [SB 5587](sb/5587) - Affordable housing dev. 1📰 379👍 905👎 7❓ - C 390 L 25
-* [HB 1141](hb/1141) - Ag. cannabis workers 6📰 355👍 928👎 7❓ - C 106 L 25
+* [HB 1141](hb/1141) - Ag. cannabis workers 7📰 355👍 928👎 7❓ - C 106 L 25
 * [HB 1210](hb/1210) - Urban area tax preferences 437👍 839👎 8❓ - C 120 L 26
 * [HB 1472](hb/1472) - Yakima & Rainier schools 6📰 403👍 869👎 7❓ - HRules X
 * [SB 5201](sb/5201) - Psychedelic substances 3📰 106👍 1143👎 29❓ - SLabor & Comm
@@ -435,7 +435,7 @@
 * [HB 1239](hb/1239) - Reentry readiness/DOC 3📰 1048👍 97👎 6❓ - HApprops
 * [HB 2523](hb/2523) - Community reinvestment prg. 6📰 564👍 579👎 8❓ - C 143 L 26
 * [HB 1223](hb/1223) - Voter challenges 416👍 731👎 2❓ - HState Govt & T
-* [HB 1747](hb/1747) - Job applicants and employees 2📰 366👍 777👎 3❓ - C 71 L 25
+* [HB 1747](hb/1747) - Job applicants and employees 3📰 366👍 777👎 3❓ - C 71 L 25
 * [SB 5114](sb/5114) - Paying state retirement benefits until the end of the month in which the retiree or beneficiary dies. 1139👍 4👎 1❓ - SWays & Means
 * [HB 1308](hb/1308) - Access to personnel records 1📰 526👍 612👎 5❓ - C 273 L 25
 * [SB 5474](sb/5474) - Organic, etc. agriculture 1📰 1123👍 18👎 1❓ - SWays & Means
@@ -543,7 +543,7 @@
 * [HB 2516](hb/2516) - Rodenticides 759👍 183👎 6❓ - HAg&Nr
 * [HB 2636](hb/2636) - Public education reviews 4📰 256👍 688👎 1❓ - HRules 3C
 * [SB 5528](sb/5528) - Transp. electrification 1📰 306👍 635👎 0❓ - C 233 L 25
-* [SB 5167](sb/5167) - Operating budget 18📰 83👍 660👎 196❓ - C 424 L 25
+* [SB 5167](sb/5167) - Operating budget 21📰 83👍 660👎 196❓ - C 424 L 25
 * [SB 5659](sb/5659) - Eliminating each local government's proportional share of Washington's housing shortage. 1📰 224👍 711👎 0❓ - SWays & Means
 * [SB 5802](sb/5802) - Transportation funds 5📰 130👍 805👎 0❓ - C 418 L 25
 * [HB 2294](hb/2294) - Prohibiting negative use restrictions on real property that have the effect of limiting consumer access to food and medicine. 12📰 21👍 907👎 3❓ - C 24 L 26
@@ -613,7 +613,7 @@
 * [HB 2658](hb/2658) - Mental health coverage 506👍 292👎 0❓ - HHC/Wellness
 * [SB 5075](sb/5075) - Prenatal and postnatal care 1📰 795👍 1👎 2❓ - SWays & Means
 * [SB 5195](sb/5195) - Capital budget 10📰 155👍 548👎 95❓ - C 414 L 25
-* [HB 1198](hb/1198) - Operating budget 4📰 229👍 250👎 317❓ - HRules X
+* [HB 1198](hb/1198) - Operating budget 6📰 229👍 250👎 317❓ - HRules X
 * [HB 1775](hb/1775) - Fur products 1📰 333👍 459👎 2❓ - HApprops
 * [SB 5352](sb/5352) - Free school meals 9📰 679👍 114👎 0❓ - SEL/K-12
 * [SB 5004](sb/5004) - School emergency response 5📰 544👍 245👎 2❓ - C 347 L 25
@@ -671,7 +671,7 @@
 * [SB 5669](sb/5669) - Irrigation dist. elections 93👍 613👎 0❓ - C 191 L 25
 * [SB 6173](sb/6173) - Apple health employer assess 4📰 631👍 72👎 3❓ - SWays & Means
 * [HB 1788](hb/1788) - Workers' compensation 1📰 427👍 271👎 7❓ - C 168 L 25
-* [HB 2218](hb/2218) - Workers' comp. medical care 244👍 458👎 3❓ - HApprops
+* [HB 2218](hb/2218) - Workers' comp. medical care 1📰 244👍 458👎 3❓ - HApprops
 * [HB 1416](hb/1416) - Tobacco & vapor products tax 6📰 85👍 616👎 2❓ - HFinance
 * [SB 6014](sb/6014) - Pregnancy accommodations 4📰 76👍 627👎 0❓ - C 76 L 26
 * [HB 2233](hb/2233) - Reducing environmental impacts associated with bags provided to customers at retail establishments. 2📰 511👍 185👎 4❓ - HEnv & Energy
@@ -791,7 +791,7 @@
 * [HB 1302](hb/1302) - Utility connection charges 2📰 10👍 529👎 1❓ - C 127 L 26
 * [HB 1496](hb/1496) - Health care information 349👍 190👎 1❓ - HRules X
 * [HB 1123](hb/1123) - Health carrier reimbursement 6📰 400👍 136👎 2❓ - HRules X
-* [HB 1357](hb/1357) - Special education funding 9📰 123👍 412👎 3❓ - HRules X
+* [HB 1357](hb/1357) - Special education funding 12📰 123👍 412👎 3❓ - HRules X
 * [HB 1289](hb/1289) - Public school survey info. 2📰 31👍 505👎 1❓ - HRules X
 * [SB 5540](sb/5540) - Students/unemployment ins. 2📰 27👍 508👎 0❓ - SRules X
 * [HB 2007](hb/2007) - Expanding opportunities for competency-based assessments in graduation pathway options. 210👍 320👎 4❓ - HRules R
@@ -2901,7 +2901,7 @@
 * [HB 1584](hb/1584) - In-person voting 2📰 - HState Govt & T
 * [HB 1581](hb/1581) - Increasing the statewide 988 behavioral health crisis response and suicide prevention line tax. 2📰 - HFinance
 * [HB 1580](hb/1580) - CTE/alt. learning exp. prgs. - HApprops
-* [HB 1579](hb/1579) - Student transportation 3📰 - HApprops
+* [HB 1579](hb/1579) - Student transportation 6📰 - HApprops
 * [HB 1578](hb/1578) - Repealing the long-term care services and supports trust program. - HEL & Human Svc
 * [HB 1575](hb/1575) - Concerning the defense of property rights. - HCivil R & Judi
 * [HB 1569](hb/1569) - Tax exemptions - HApprops

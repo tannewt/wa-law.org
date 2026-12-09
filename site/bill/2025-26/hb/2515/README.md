@@ -10,6 +10,7 @@
 * [Engrossed Second Substitute](S2.E/)
 
 ## 📰 Articles
+* 12/04/2026 [The Urbanist](/org/the_urbanist/) - [Ferguson Backs Data Center Regulations, Advocates Push Moratorium](https://www.theurbanist.org/ferguson-backs-data-center-regulations-advocates-push-moratorium/#:~:text=House%20Bill%202515)
 * 10/29/2026 [The Burner](/org/the_burner/) - [Here’s Every Candidate Who Took Money From ICE’s Landlord And Data Center Tycoon, Sabey Corporation](https://www.theburnerseattle.com/post/here-s-every-candidate-who-took-money-from-ice-s-landlord-and-data-center-tycoon-sabey-corporation#:~:text=House%20Bill%202515)
 * 07/21/2026 [The Center Square](/org/the_center_square/) - [Spokane County weighs zoning rules over data center moratorium | Washington | thecentersquare.com](https://www.thecentersquare.com/washington/article_aba28fd3-aaf4-41d6-a6de-dcef05b7e3fb.html#:~:text=safeguards)
 * 06/24/2026 [The Center Square](/org/the_center_square/) - [WATCH: How data centers rescued a struggling central Washington community | Washington | thecentersquare.com](https://www.thecentersquare.com/washington/article_4fd6044d-5a5d-4152-b0a0-8dce7f20f361.html#:~:text=legislation)

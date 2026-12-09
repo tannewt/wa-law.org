@@ -11,6 +11,7 @@
 * [Session Law](S2.SL/)
 
 ## 📰 Articles
+* 12/07/2026 [House Democrats](/org/house_democrats/) - [Ortiz-Self to Chair House Labor & Workplace Standards Committee – Washington State House Democrats](https://housedemocrats.wa.gov/blog/2026/12/07/ortiz-self-to-chair-house-labor-workplace-standards-committee/#:~:text=HB%202105)
 * 10/27/2026 [Northwest Progressive Institute](/org/northwest_progressive_institute/) - [Four competitive all-Democratic legislative races are requiring King and Snohomish voters to weigh more than party affiliation - NPI's Cascadia Advocate](https://www.nwprogressive.org/weblog/2026/10/four-competitive-all-democratic-legislative-races-are-requiring-king-and-snohomish-voters-to-weigh-more-than-party-affiliation.html#:~:text=Immigrant%20Worker%20Protection%20Act)
 * 04/03/2026 [Senate Democrats](/org/senate_democrats/) - [Protecting our rights and freedoms from federal overreach - Sen. Jamie Pedersen](https://senatedemocrats.wa.gov/pedersen/2026/04/03/protecting-our-rights-and-freedoms-from-federal-overreach/#:~:text=HB%202105)
 * 04/02/2026 [Senate Democrats](/org/senate_democrats/) - [2026 legislative session wrap up - Sen. Claire Wilson](https://senatedemocrats.wa.gov/wilson/2026/04/02/2026-legislative-session-wrap-up/#:~:text=2105)

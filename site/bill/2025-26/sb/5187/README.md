@@ -24,6 +24,8 @@
 * 01/23/2025 [Washington St Pta](/org/washington_st_pta/) - [WSPTA Testifies: Close the Funding Gaps - WSPTA](https://www.wastatepta.org/wspta-testifies-4/#:~:text=SB%205187)
 * 01/19/2025 [Senate Democrats](/org/senate_democrats/) - [This Week In The Senate - Week 2: Rent stabilization, education funding and MLK Day 2025 - Washington Senate Democrats](https://senatedemocrats.wa.gov/blog/2025/01/19/this-week-in-the-senate-week-2-rent-stabilization-education-funding-and-mlk-day-2025/#:~:text=SB%205187)
 * 01/13/2025 [Washington St Pta](/org/washington_st_pta/) - [69th Legislature Convenes January 13 Amid New Faces, Projected Deficit - WSPTA](https://www.wastatepta.org/69th-legislature-convenes-january-13-amid-new-faces-projected-deficit/#:~:text=SB%205187)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 4](https://www.rainydayrecess.org/2230213/episodes/16557669-big-3-briefing-week-4#:~:text=SB%205187)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 10 - Our Senate Bills Enter the House Lion's Den](https://www.rainydayrecess.org/2230213/episodes/16813873-big-3-briefing-week-10-our-senate-bills-enter-the-house-lion-s-den#:~:text=SB%205187)
 
 ## Meetings
 ### Tue 02/11 04:00 PM - Ways & Means (WM): SB 5187 Student transportation

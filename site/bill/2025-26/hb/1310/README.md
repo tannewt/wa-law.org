@@ -13,6 +13,9 @@
 * 01/27/2025 [Washington St Pta](/org/washington_st_pta/) - [Big 3 bills heard in Senate Ed, Special Education bills to be heard this week - WSPTA](https://www.wastatepta.org/2025session-week3/#:~:text=HB%201310)
 * 01/27/2025 [House Democrats](/org/house_democrats/) - [The House Hot Sheet for Week 3 of the 2025 Legislative Session – Washington State House Democrats](https://housedemocrats.wa.gov/blog/2025/01/27/the-house-hot-sheet-for-week-3-of-the-2025-legislative-session/#:~:text=HB%201310)
 * 01/24/2025 [House Republicans](/org/house_republicans/) - [The Week Ahead: Jan. 27-31, 2025 | Washington State House Republicans](https://houserepublicans.wa.gov/week/the-week-ahead-jan-27-31-2025/#:~:text=HB%201310)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 4](https://www.rainydayrecess.org/2230213/episodes/16557669-big-3-briefing-week-4#:~:text=HB%201310)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 5 - A Marathon, Not a Sprint](https://www.rainydayrecess.org/2230213/episodes/16591581-big-3-briefing-week-5-a-marathon-not-a-sprint#:~:text=HB%201310)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 8 - Bloodbath](https://www.rainydayrecess.org/2230213/episodes/16733867-big-3-briefing-week-8-bloodbath#:~:text=HB%201310)
 
 ## Meetings
 ### Thu 01/30 04:00 PM - Appropriations (APP): HB 1310 Special education funding

@@ -11,6 +11,7 @@
 * [Session Law](S.SL/)
 
 ## 📰 Articles
+* 12/03/2026 [The Urbanist](/org/the_urbanist/) - [Tacoma Considers Wiping Parking Mandates Off the Books](https://www.theurbanist.org/tacoma-considers-wiping-parking-mandates-off-the-books/#:~:text=Senate%20Bill%205184)
 * 09/15/2026 [The Urbanist](/org/the_urbanist/) - [Bellevue Council Faces Decision Point on Parking Reform](https://www.theurbanist.org/bellevue-council-parking/#:~:text=Senate%20Bill%205184)
 * 05/22/2026 [Senate Democrats](/org/senate_democrats/) - [Successes on housing affordability - Sen. Jessica Bateman](https://senatedemocrats.wa.gov/bateman/2026/05/22/successes-on-housing-affordability/#:~:text=SB%205184,)
 * 03/11/2026 [The Center Square](/org/the_center_square/) - [Spokane Valley to challenge state parking mandates with $100K study | Washington | thecentersquare.com](https://www.thecentersquare.com/washington/article_f5dfaf6f-203f-422d-9ee5-7a3cc5fdd6b0.html#:~:text=Senate%20Bill%205184)

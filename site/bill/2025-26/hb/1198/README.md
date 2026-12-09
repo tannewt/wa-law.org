@@ -12,6 +12,8 @@
 * 03/24/2025 [Washington St Pta](/org/washington_st_pta/) - [Bring On the Budgets (and the Revenue Ideas!) - WSPTA](https://www.wastatepta.org/bring-on-the-budgets-and-the-revenue-ideas/#:~:text=HB%201198)
 * 03/21/2025 [House Republicans](/org/house_republicans/) - [The Week Ahead: March 24 - 28, 2025 | Washington State House Republicans](https://houserepublicans.wa.gov/week/the-week-ahead-march-24-28-2025/#:~:text=HB%201198)
 * 01/13/2025 [Washington St Pta](/org/washington_st_pta/) - [69th Legislature Convenes January 13 Amid New Faces, Projected Deficit - WSPTA](https://www.wastatepta.org/69th-legislature-convenes-january-13-amid-new-faces-projected-deficit/#:~:text=HB%201198)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 10 - Our Senate Bills Enter the House Lion's Den](https://www.rainydayrecess.org/2230213/episodes/16813873-big-3-briefing-week-10-our-senate-bills-enter-the-house-lion-s-den#:~:text=HB1198)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 12 - The man behind the curtain](https://www.rainydayrecess.org/2230213/episodes/16902937-big-3-briefing-week-12-the-man-behind-the-curtain#:~:text=HB%201198)
 
 ## Meetings
 ### Tue 03/25 04:00 PM - Appropriations (APP): PSHB 1198 -Making 2025-2027 fiscal biennium operating appropriations. (Remote Testimony Available).

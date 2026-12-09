@@ -7,6 +7,7 @@
 * [Original Bill](1/)
 
 ## 📰 Articles
+* 12/07/2026 [House Democrats](/org/house_democrats/) - [Ortiz-Self to Chair House Labor & Workplace Standards Committee – Washington State House Democrats](https://housedemocrats.wa.gov/blog/2026/12/07/ortiz-self-to-chair-house-labor-workplace-standards-committee/#:~:text=HB%201747)
 * 07/22/2025 [Senate Democrats](/org/senate_democrats/) - [Protecting Washington - Washington Senate Democrats](https://senatedemocrats.wa.gov/protecting-washington/#:~:text=HB%201747)
 * 06/18/2025 [Senate Democrats](/org/senate_democrats/) - [New laws improve worker protections - Sen. Jamie Pedersen](https://senatedemocrats.wa.gov/pedersen/2025/06/18/new-laws-improve-worker-protections/#:~:text=HB%201747)
 

@@ -5,7 +5,7 @@
 		<link>https://wa-law.org/bill/2025-26/sb/6231/</link>
 		<description>Updates about SB 6231</description>
 		<language>en-US</language>
-		<lastBuildDate>Tue, 26 May 2026 13:00:46 GMT</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 16:26:35 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -437,6 +437,13 @@
 			<pubDate>Tue, 26 May 2026 13:00:46 GMT</pubDate>
 			<category>news</category>
 			<guid isPermaLink="true">https://www.theurbanist.org/seattle-advances-data-center-moratorium-amid-public-backlash/#:~:text=Senate%20bill</guid>
+		</item>
+		<item>
+			<title>Hansen files bill to end Washington’s data center tax breaks - Sen. Drew Hansen</title>
+			<description>News article "Hansen files bill to end Washington’s data center tax breaks - Sen. Drew Hansen" from Senate Democrats.</description>
+			<pubDate>Tue, 08 Dec 2026 16:26:35 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://senatedemocrats.wa.gov/hansen/2026/12/08/hansen-files-bill-to-end-washingtons-data-center-tax-breaks/#:~:text=SB%206231</guid>
 		</item>
 	</channel>
 </rss>

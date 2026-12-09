@@ -69,6 +69,7 @@
 * 03/24/2025 [Washington St Pta](/org/washington_st_pta/) - [Bring On the Budgets (and the Revenue Ideas!) - WSPTA](https://www.wastatepta.org/bring-on-the-budgets-and-the-revenue-ideas/#:~:text=HB%202049)
 * 03/24/2025 [House Democrats](/org/house_democrats/) - [House Democratic Operating Budget Holds the Line on Housing, Food Assistance, and Maintains Critical Services and Programs – Washington State House Democrats](https://housedemocrats.wa.gov/blog/2025/03/24/house-democratic-operating-budget-holds-the-line-on-housing-food-assistance-and-maintains-critical-services-and-programs/#:~:text=legislation%20to%20modify%20the%20state%20and%20local%20property%20tax%20authority)
 * 05/11/2022 [Senate Democrats](/org/senate_democrats/) - [Investing in Education - Sen. Marko Liias](https://senatedemocrats.wa.gov/liias/issues/investing-in-education/#:~:text=HB%202049)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [School Board - Budget Work Session + Guardrails](https://www.rainydayrecess.org/2230213/episodes/17260222-school-board-budget-work-session-guardrails#:~:text=ESHB%202049)
 * [United Ways of the Pacific Northwest](/org/united_ways_of_the_pacific_northwest/) - [New Revenue Approach Release as Sine Die Comes April 27 - United Ways of the Pacific Northwest](https://www.uwpnw.org/legupdate04212025#:~:text=HB%202049)
 
 ## Meetings

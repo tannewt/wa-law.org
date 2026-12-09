@@ -7,6 +7,9 @@
 * [Original Bill](1/)
 * [Substitute Bill](S/)
 
+## 📰 Articles
+* 12/07/2026 [House Democrats](/org/house_democrats/) - [Ortiz-Self to Chair House Labor & Workplace Standards Committee – Washington State House Democrats](https://housedemocrats.wa.gov/blog/2026/12/07/ortiz-self-to-chair-house-labor-workplace-standards-committee/#:~:text=HB%202218)
+
 ## Meetings
 ### Fri 01/16 10:30 AM - Labor & Workplace Standards (LAWS): HB 2218 Workers' comp. medical care
 #### 244 👍 - Pro

@@ -11,6 +11,7 @@
 * [Session Law](S.SL/)
 
 ## 📰 Articles
+* 12/08/2026 [Senate Democrats](/org/senate_democrats/) - [Hansen files bill to end Washington’s data center tax breaks - Sen. Drew Hansen](https://senatedemocrats.wa.gov/hansen/2026/12/08/hansen-files-bill-to-end-washingtons-data-center-tax-breaks/#:~:text=SB%206231)
 * 05/26/2026 [The Urbanist](/org/the_urbanist/) - [Seattle Advances Data Center Moratorium, Amid Public Backlash](https://www.theurbanist.org/seattle-advances-data-center-moratorium-amid-public-backlash/#:~:text=Senate%20bill)
 * 03/31/2026 [Washington State Standard](/org/washington_state_standard/) - [Gov. Bob Ferguson has a critical choice to make on data centers • Washington State Standard](https://washingtonstatestandard.com/2026/03/31/gov-bob-ferguson-has-a-critical-choice-to-make-on-data-centers/#:~:text=Senate%20Bill%206231)
 * 03/18/2026 [House Republicans](/org/house_republicans/) - [The largest tax increase in state history: How Democrats are taxing you | Washington State House Republicans](https://houserepublicans.wa.gov/how-democrats-are-taxing-you/#:~:text=SB%206231)

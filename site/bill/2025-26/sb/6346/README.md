@@ -11,6 +11,7 @@
 * [Session Law](S.SL/)
 
 ## 📰 Articles
+* 11/30/2026 [The Center Square](/org/the_center_square/) - [Washington committed millions to income tax prep before bill's passage | Washington | thecentersquare.com](https://www.thecentersquare.com/washington/article_5bbfc8d1-8bc9-4992-91e0-6db70e73e6d9.html#:~:text=SB%206346)
 * 11/17/2026 [Washington State Standard](/org/washington_state_standard/) - [Democrats re-elect Jinkins as House speaker in WA Legislature • Washington State Standard](https://washingtonstatestandard.com/2026/11/16/democrats-re-elect-jinkins-as-house-speaker-in-wa-legislature/#:~:text=controversial%20income%20tax%20law)
 * 11/16/2026 [Washington State Standard](/org/washington_state_standard/) - [After big wins, WA House Democrats face an internal duel for speaker • Washington State Standard](https://washingtonstatestandard.com/2026/11/16/after-big-wins-wa-house-democrats-face-an-internal-duel-for-speaker/#:~:text=controversial%20income%20tax%20law)
 * 11/04/2026 [Washington State Standard](/org/washington_state_standard/) - [Washington voters embracing income tax on high earners • Washington State Standard](https://washingtonstatestandard.com/2026/11/03/washington-voters-embracing-income-tax-on-high-earners/#:~:text=Senate%20Bill%206346)

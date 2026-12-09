@@ -64,6 +64,13 @@
 * 01/24/2025 [Washington State Standard](/org/washington_state_standard/) - [In tight budget year, pressure builds to boost WA school funding • Washington State Standard](https://washingtonstatestandard.com/2025/01/23/in-tight-budget-year-pressure-builds-to-boost-wa-school-funding/#:~:text=Senate%20Bill%205263)
 * 01/19/2025 [Senate Democrats](/org/senate_democrats/) - [This Week In The Senate - Week 2: Rent stabilization, education funding and MLK Day 2025 - Washington Senate Democrats](https://senatedemocrats.wa.gov/blog/2025/01/19/this-week-in-the-senate-week-2-rent-stabilization-education-funding-and-mlk-day-2025/#:~:text=SB%205263)
 * 05/11/2022 [Senate Democrats](/org/senate_democrats/) - [Investing in Education - Sen. Marko Liias](https://senatedemocrats.wa.gov/liias/issues/investing-in-education/#:~:text=SB%205263)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 4](https://www.rainydayrecess.org/2230213/episodes/16557669-big-3-briefing-week-4#:~:text=SB%205263)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 5 - A Marathon, Not a Sprint](https://www.rainydayrecess.org/2230213/episodes/16591581-big-3-briefing-week-5-a-marathon-not-a-sprint#:~:text=SB%205263)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 8 - Bloodbath](https://www.rainydayrecess.org/2230213/episodes/16733867-big-3-briefing-week-8-bloodbath#:~:text=SB%205263)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 10 - Our Senate Bills Enter the House Lion's Den](https://www.rainydayrecess.org/2230213/episodes/16813873-big-3-briefing-week-10-our-senate-bills-enter-the-house-lion-s-den#:~:text=5263)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 11 - Don Your Green-Tinted Glasses](https://www.rainydayrecess.org/2230213/episodes/16855328-big-3-briefing-week-11-don-your-green-tinted-glasses#:~:text=SB%205263)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 12 - The man behind the curtain](https://www.rainydayrecess.org/2230213/episodes/16902937-big-3-briefing-week-12-the-man-behind-the-curtain#:~:text=SB%205263)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 13 - Rung by Rung](https://www.rainydayrecess.org/2230213/episodes/16955720-big-3-briefing-week-13-rung-by-rung#:~:text=SB%205263)
 
 ## Meetings
 ### Wed 03/19 04:00 PM - Appropriations (APP): E2SSB 5263 Special education funding

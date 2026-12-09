@@ -29,6 +29,9 @@
 * 03/24/2025 [Senate Democrats](/org/senate_democrats/) - [This Week In The Senate - Week 11: Operating and Transportation budgets released - Washington Senate Democrats](https://senatedemocrats.wa.gov/blog/2025/03/23/this-week-in-the-senate-week-11-operating-and-transportation-budgets-released/#:~:text=Senate%20Bill%205167)
 * 01/13/2025 [Washington St Pta](/org/washington_st_pta/) - [69th Legislature Convenes January 13 Amid New Faces, Projected Deficit - WSPTA](https://www.wastatepta.org/69th-legislature-convenes-january-13-amid-new-faces-projected-deficit/#:~:text=SB%205167)
 * 01/12/2025 [Senate Democrats](/org/senate_democrats/) - [This Week In The Senate - Week 1: Welcome to the 2025 session! - Washington Senate Democrats](https://senatedemocrats.wa.gov/blog/2025/01/12/this-week-in-the-senate-week-1-welcome-to-the-2025-session/#:~:text=Senate%20Bill%205167)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 10 - Our Senate Bills Enter the House Lion's Den](https://www.rainydayrecess.org/2230213/episodes/16813873-big-3-briefing-week-10-our-senate-bills-enter-the-house-lion-s-den#:~:text=SB5167)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 11 - Don Your Green-Tinted Glasses](https://www.rainydayrecess.org/2230213/episodes/16855328-big-3-briefing-week-11-don-your-green-tinted-glasses#:~:text=SB%205167)
+* [Rainy Day Recess](/org/rainy_day_recess/) - [Big 3 Briefing, Week 13 - Rung by Rung](https://www.rainydayrecess.org/2230213/episodes/16955720-big-3-briefing-week-13-rung-by-rung#:~:text=SB%205167)
 
 ## Meetings
 ### Tue 03/25 04:00 PM - Ways & Means (WM): PSSB 5167: All other. (Remote Testimony Available).
