@@ -43,7 +43,7 @@ Testifying:
 * 💵Bill Clarke - WA REALTORS
 * Brady Nordstrom
 * Sandesh Sadalge - Councilmember, City of Tacoma
-* Nicholas Carr - Office of the Governor
+* 💵Nicholas Carr - Office of the Governor
 * Bill Cornell - Preg O'Donnell Gillette
 
 #### 7 👎 - Con

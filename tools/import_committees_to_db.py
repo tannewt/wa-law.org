@@ -16,7 +16,7 @@ FORCE_FETCH = True
 
 async def main():
     session = url_history.HistorySession("committee_cache.db")
-    for start_year in range(2025, 2027, 2):
+    for start_year in range(2025, 2029, 2):
         biennium = f"{start_year:4d}-{(start_year+1) % 100:02d}"
         cur.execute("SELECT rowid FROM bienniums WHERE name = ?", (biennium,))
         biennium_rowid = cur.fetchone()[0]

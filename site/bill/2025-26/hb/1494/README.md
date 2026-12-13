@@ -15,7 +15,7 @@
 ### Thu 03/13 04:00 PM - Ways & Means (WM): HB 1494 Multiple-unit dwellings/tax
 #### 52 👍 - Pro
 Testifying:
-* Nicholas Carr - Office of the Governor
+* 💵Nicholas Carr - Office of the Governor
 * 💵Anthony Hemstad - Washington Housing Development, LLC
 
 #### 723 👎 - Con

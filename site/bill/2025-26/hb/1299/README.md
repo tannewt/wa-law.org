@@ -24,7 +24,7 @@ Testifying:
 * Catie Gould - [Sightline Institute](/org/sightline_institute/)
 * Kevin Maas
 * Blake Lyon - Director of Planning and Community Development for the City of Bellingham, WA
-* Nicholas Carr - Office of the Governor
+* 💵Nicholas Carr - Office of the Governor
 * Daniel Herriges - Parking Reform Network
 * 💵Ron Davis - Sightline, on behalf of the coalition we have gathered
 * Sonja Max

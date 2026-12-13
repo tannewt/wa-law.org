@@ -39,7 +39,7 @@ POSITION_TO_EMOJI = {"Pro": "👍", "Con": "👎", "Other": "❓"}
 
 now = datetime.datetime.now()
 
-for start_year in range(2025, 2027, 2):
+for start_year in range(2025, 2029, 2):
     biennium = f"{start_year:4d}-{(start_year + 1) % 100:02d}"
     bills_path = site_root / f"bill/{biennium}/"
     bills_path.mkdir(parents=True, exist_ok=True)

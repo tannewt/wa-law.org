@@ -22,7 +22,7 @@
 Testifying:
 * James McMahan - WA Assoc Sheriffs & Police Chiefs
 * David Frockt - Office of the Governor
-* Nicholas Carr - Office of the Governor
+* 💵Nicholas Carr - Office of the Governor
 * 💵Simone Boe - [Washington Education Association](/org/washington_education_association/)
 * Mary Hull-Drury - Washington Realtors
 * 💵Nicole Gomez - Washington Federation of State Employees/Lobbyist

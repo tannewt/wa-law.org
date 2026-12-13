@@ -1,0 +1,10 @@
+[wa-law.org](/) > [bill](/bill/) > [2027-28](/bill/2027-28/) > [HB 1038](/bill/2027-28/hb/1038/) > [Original Bill](/bill/2027-28/hb/1038/1/)
+
+# HB 1038 - Students/unemployment ins.
+
+[Source](http://lawfilesext.leg.wa.gov/biennium/2027-28/Pdf/Bills/House%20Bills/1038.pdf)
+
+## Section 1
+The legislature finds that there is a current automatic restriction disqualifying an otherwise eligible worker from receiving unemployment insurance benefits when the worker is enrolled in school for 12 or more instructional hours per week for a program lasting longer than 60 days, which can be overcome by a worker based on limited factors. This restriction was originally enacted in 1977. However, the legislature recognizes that the ways in which people work and study have changed significantly since then. With the growth of distance learning, online learning, and evening and weekend programs designed for working professionals, there are many more opportunities to attend school while working full time. The legislature finds that, according to data available through the national center for education statistics, approximately 40 percent of full-time students are employed, and 10 percent of full-time students work more than 35 hours per week. Educational and vocational training opportunities open doors to higher-paying roles and stronger long-term earnings growth, but only if students can afford to finish their program of study. Older students, students of color, and students with children are more likely to be working while pursuing postsecondary education. Working students are supporting themselves and their families. And working students are no less vulnerable than other workers. The legislature recognizes that student workers should not face additional and automatic barriers to accessing unemployment insurance benefits when they otherwise meet the eligibility criteria for benefits. Therefore, the legislature hereby repeals the automatic disqualification for student workers.
+
+## Section 2

@@ -9,6 +9,7 @@
 * [Engrossed Substitute](S.E/)
 
 ## 📰 Articles
+* 05/01/2026 [Senate Democrats](/org/senate_democrats/) - [2026 legislative session recap - Sen. Vandana Slatter](https://senatedemocrats.wa.gov/slatter/2026/05/01/2026-legislative-session-recap/#:~:text=6210)
 * 02/20/2026 [Senate Democrats](/org/senate_democrats/) - [February legislative update - Sen. Vandana Slatter](https://senatedemocrats.wa.gov/slatter/2026/02/19/february-legislative-update/#:~:text=6210)
 
 ## Meetings

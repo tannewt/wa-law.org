@@ -11,6 +11,7 @@
 * [Session Law](S.SL/)
 
 ## 📰 Articles
+* 12/09/2026 [Cascadia Daily News](/org/cascadia_daily_news/) - [White House sues Washington state over laws related to federal immigration arrests | Cascadia Daily News](https://www.cascadiadaily.com/2026/dec/09/white-house-sues-washington-state-over-laws-related-to-federal-immigration-work/#:~:text=deleted%20after%2021%20days)
 * 12/09/2026 [Washington State Standard](/org/washington_state_standard/) - [Trump administration challenges Washington mask ban, license plate reader rules • Washington State Standard](https://washingtonstatestandard.com/2026/12/08/trump-administration-challenges-washington-mask-ban-license-plate-reader-rules/#:~:text=deleted%20after%2021%20days)
 * 11/18/2026 [MyNorthwest](/org/mynorthwest/) - [Redmond removes all Flock license plate reader cameras, citing privacy concerns - MyNorthwest.com](https://mynorthwest.com/local/license-plate-reader-cameras/4301884#:~:text=Senate%20Bill%206002)
 * 11/04/2026 [MyNorthwest](/org/mynorthwest/) - [Renton pulls plug on Flock camera contract amid privacy debate - MyNorthwest.com](https://mynorthwest.com/mynorthwest-politics/renton-flock-camera-contract/4294797#:~:text=state%20law)

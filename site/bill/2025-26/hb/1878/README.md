@@ -11,6 +11,7 @@
 * [Session Law](S.SL/)
 
 ## 📰 Articles
+* 12/12/2026 [FOX13](/org/fox13/) - [New 2027 WA laws explained | FOX 13 Seattle](https://www.fox13seattle.com/news/new-2027-wa-laws#:~:text=complete%20a%20driver's%20education%20course%20before)
 * 06/30/2026 [Cascadia Daily News](/org/cascadia_daily_news/) - [Work zone speed camera fines in WA rise to $125 on July 1 | Cascadia Daily News](https://www.cascadiadaily.com/2026/jun/30/work-zone-speed-camera-fines-in-wa-rise-to-125-on-july-1/#:~:text=legislation%20requiring)
 * 06/30/2026 [Washington State Standard](/org/washington_state_standard/) - [Work zone speed camera fines in WA rise to $125 on July 1 • Washington State Standard](https://washingtonstatestandard.com/2026/06/30/work-zone-speed-camera-fines-in-wa-rise-to-125-on-july-1/#:~:text=legislation%20requiring)
 * 05/19/2026 [Washington State Standard](/org/washington_state_standard/) - [Deaths on Washington roads drop again • Washington State Standard](https://washingtonstatestandard.com/2026/05/19/deaths-on-washington-roads-drop-again/#:~:text=mandate%20driver’s%20education)

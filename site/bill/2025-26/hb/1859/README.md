@@ -11,6 +11,7 @@
 * [Session Law](S2.SL/)
 
 ## 📰 Articles
+* 05/01/2026 [Senate Democrats](/org/senate_democrats/) - [2026 legislative session recap - Sen. Vandana Slatter](https://senatedemocrats.wa.gov/slatter/2026/05/01/2026-legislative-session-recap/#:~:text=House%20Bill 1859)
 * 04/24/2026 [Senate Democrats](/org/senate_democrats/) - [Senate Housing Committee 2026 Report - Sen. Jessica Bateman](https://senatedemocrats.wa.gov/bateman/2026/04/24/senate-housing-committee-2026-report/#:~:text=HB%201859)
 * 03/18/2026 [Senate Democrats](/org/senate_democrats/) - [What we accomplished this session  - Sen. Manka Dhingra](https://senatedemocrats.wa.gov/dhingra/2026/03/18/what-we-accomplished-this-session/#:~:text=HB%201859)
 * 03/17/2026 [Senate Democrats](/org/senate_democrats/) - [Legislature adjourns with big results for Spokane - Sen. Marcus Riccelli](https://senatedemocrats.wa.gov/riccelli/2026/03/17/legislature-adjourns-with-big-results-for-spokane/#:~:text=House%20Bill%201859)

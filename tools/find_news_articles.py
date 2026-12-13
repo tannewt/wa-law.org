@@ -56,7 +56,7 @@ EXCLUDE = {
 DATE_PATTERN = r"(\d{4})[/-](\d{2}|\w{3})[/-](\d{2})[^\d]"
 
 
-after_date = arrow.get(2026, 5, 2)
+after_date = arrow.get(2026, 11, 20)
 
 
 def parse_date(content):

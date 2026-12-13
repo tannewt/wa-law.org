@@ -74,7 +74,7 @@ short_committee_status_to_acronym = {
 
 async def main():
     session = url_history.HistorySession("org-website.db")
-    for start_year in range(2023, 2027, 2):
+    for start_year in range(2025, 2029, 2):
         biennium = f"{start_year:4d}-{(start_year+1) % 100:02d}"
         print(biennium)
 
@@ -112,7 +112,7 @@ async def main():
             bill_status_rowid = cur.fetchone()[0]
 
             cur.execute("INSERT OR IGNORE INTO bill_status (bill_rowid, bill_status_rowid, action_date) VALUES (?, ?, ?)", (bill_rowid, bill_status_rowid, action_date))
-            
+
             if history_line:
                 history_line = history_line.text
                 cur.execute("INSERT OR IGNORE INTO bill_history (bill_rowid, action_date, history_line) VALUES (?, ?, ?)", (bill_rowid, action_date, history_line))

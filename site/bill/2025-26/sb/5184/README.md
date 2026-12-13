@@ -86,7 +86,7 @@ Testifying:
 * Catie Gould
 * Dana Christiansen - Kids unlimited
 * Blake Lyon - Director of Planning and Community Development for the City of Bellingham, WA
-* Nicholas Carr - Office of the Governor
+* 💵Nicholas Carr - Office of the Governor
 * Jennifer Gregerson
 * 💵Ron Davis - Sightline, on Behalf of the Coalition in Support of Parking Reform
 * Joe Tovar
@@ -161,7 +161,7 @@ Testifying:
 * Zack Zappone - [City of Spokane](/org/city_of_spokane/)
 * Wes Stewart - Sierra Club Washington
 * Susan Davenport - Thurston Housing Land Trust
-* Nicholas Carr - Office of the Governor
+* 💵Nicholas Carr - Office of the Governor
 * Jace Cotton
 * 💵Amy Anderson - [Washington Childcare Centers Association](/org/washington_childcare_centers_association/)
 * Kevin Troutt

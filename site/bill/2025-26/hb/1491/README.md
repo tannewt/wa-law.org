@@ -88,7 +88,7 @@ Testifying:
 Testifying:
 * 💵Bryce Yadon - [Futurewise](/org/futurewise/)
 * Mary Lou Pauly - Mayor, City of Issaquah
-* Nicholas Carr - Office of the Governor
+* 💵Nicholas Carr - Office of the Governor
 * Geoff Anderson - AIAWA (American Institute of Architects WA Council)
 * 💵Michele Thomas - Washington Low Income Housing Alliance
 * 💵Dan Bertolet - [Sightline Institute](/org/sightline_institute/)
@@ -155,7 +155,7 @@ Testifying:
 * 💵Bryce Yadon - [Futurewise](/org/futurewise/)
 * 💵John Traynor - washington state labor council, afl-cio
 * 💵Michele Thomas - Washington Low Income Housing Alliance
-* Nicholas Carr - Office of the Governor
+* 💵Nicholas Carr - Office of the Governor
 
 #### 561 👎 - Con
 Testifying:

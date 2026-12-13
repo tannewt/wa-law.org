@@ -152,7 +152,7 @@ async def main():
     requests = url_history.HistorySession("bill_cache.db")
     all_bills_readme = ["# All Bills by Biennium"]
 
-    for start_year in range(2025, 2027, 2):
+    for start_year in range(2027, 2029, 2):
         biennium = f"{start_year:4d}-{(start_year+1) % 100:02d}"
         print(biennium)
 
@@ -226,20 +226,25 @@ async def main():
             count += 1
         print(count, "bill docs")
 
+        all_legislation = []
         url = api_root_url + f"/LegislationService.asmx/GetLegislationByYear?year={start_year}"
         legislationOdd = await requests.get(url, fetch_again=FORCE_FETCH)
         legislationOdd = BeautifulSoup(legislationOdd.decode("utf-8"), "xml")
-        url = api_root_url + f"/LegislationService.asmx/GetLegislationByYear?year={start_year+1}"
-        legislationEven = await requests.get(url, fetch_again=FORCE_FETCH)
-        legislationEven = BeautifulSoup(legislationEven.decode("utf-8"), "xml")
+        all_legislation.extend(legislationOdd.find_all("LegislationInfo"))
+        # url = api_root_url + f"/LegislationService.asmx/GetLegislationByYear?year={start_year+1}"
+        # legislationEven = await requests.get(url, fetch_again=FORCE_FETCH)
+        # legislationEven = BeautifulSoup(legislationEven.decode("utf-8"), "xml")
+        # all_legislation.extend(legislationEven.find_all("LegislationInfo"))
         url = api_root_url + f"/LegislationService.asmx/GetPreFiledLegislationInfo?"
         legislationPrefiled = await requests.get(url, fetch_again=FORCE_FETCH)
         legislationPrefiled = BeautifulSoup(legislationPrefiled.decode("utf-8"), "xml")
+        legislationPrefiled = legislationPrefiled.find_all("LegislationInfo")
+        all_legislation.extend(legislationPrefiled)
         count = 0
         bills_by_sponsor = {}
         bills_by_number = {}
         sponsor_by_bill_number = {}
-        for info in legislationOdd.find_all("LegislationInfo") + legislationEven.find_all("LegislationInfo") + legislationPrefiled.find_all("LegislationInfo"):
+        for info in all_legislation:
             bill_number = info.BillNumber.text
             bill_id = info.BillId.text
 
@@ -296,6 +301,8 @@ async def main():
                 break
             url = api_root_url + f"/AmendmentService.asmx/GetAmendments?year={year}"
             amendments = await requests.get(url)
+            if not amendments:
+                continue
             amendments = BeautifulSoup(amendments.decode("utf-8"), "xml")
             count = 0
             for amendment in amendments.find_all("Amendment"):

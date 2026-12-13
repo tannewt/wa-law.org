@@ -51,7 +51,7 @@ Testifying:
 ### Fri 02/21 01:30 PM - Finance (FIN): HB 1717 Affordable housing/sales tax
 #### 107 👍 - Pro
 Testifying:
-* Nicholas Carr - Office of the Governor
+* 💵Nicholas Carr - Office of the Governor
 * 💵Ryan Donohue - Habitat for Humanity Seattle-King & Kittitas Counties
 * 💵Curtis Steinhauer - [Washington State Association of Counties](/org/washington_state_association_of_counties/)
 * Meloney Rosen - Yakima Valley Partners Habitat for Humanity
