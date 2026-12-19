@@ -16,7 +16,7 @@ Testifying:
 * Brian Cullinane - Ellensburg Licensing
 * Elisha Wilhelm - Auto License Services, Inc.
 * 💵Marian Dacca
-* Cherie Adams - Vehicle Subagents of Tomorrow Association
+* Cherie Adams - [Vehicle Subagents of Tomorrow Association](/org/vehicle_subagents_of_tomorrow_association/)
 
 #### 14 👎 - Con
 Testifying:

@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+	<channel>
+		<title>SB 5105 - Snohomish county/transport.</title>
+		<link>https://wa-law.org/bill/2027-28/sb/5105/</link>
+		<description>Updates about SB 5105</description>
+		<language>en-US</language>
+		<lastBuildDate>Fri, 18 Dec 2026 05:53:46 GMT</lastBuildDate>
+		<generator>rfeed v1.1.1</generator>
+		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+		<item>
+			<title>Prefiled for introduction.</title>
+			<description>Prefiled for introduction.</description>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+			<category>official</category>
+			<guid isPermaLink="false">2026-12-15/Prefiled for introduction.</guid>
+		</item>
+		<item>
+			<title>Higher sales tax or tolls? Voters in WA county may face choice to replace old bridge • Washington State Standard</title>
+			<description>News article "Higher sales tax or tolls? Voters in WA county may face choice to replace old bridge • Washington State Standard" from Washington State Standard.</description>
+			<pubDate>Wed, 16 Dec 2026 15:00:25 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://washingtonstatestandard.com/2026/12/16/higher-sales-tax-or-tolls-voters-in-wa-county-may-face-choice-to-replace-old-bridge/#:~:text=the%2042-page%20bill</guid>
+		</item>
+		<item>
+			<title>WSDOT unveils draft plans to replace aging US 2 trestle in Snohomish County – KIRO 7 News Seattle</title>
+			<description>News article "WSDOT unveils draft plans to replace aging US 2 trestle in Snohomish County – KIRO 7 News Seattle" from KIRO7.</description>
+			<pubDate>Fri, 18 Dec 2026 05:53:46 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://www.kiro7.com/news/local/wsdot-unveils-draft-plans-replace-aging-us-2-trestle-snohomish-county/JX667ZBE3RAW3MIZDNPMWWWFZE/#:~:text=his%20bill%20addresses</guid>
+		</item>
+	</channel>
+</rss>

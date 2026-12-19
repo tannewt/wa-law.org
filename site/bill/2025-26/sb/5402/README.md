@@ -17,7 +17,7 @@
 #### 1278 👍 - Pro
 Testifying:
 * Bailey Medilo - [The Washington Bus](/org/the_washington_bus/)
-* Miguel Garduno Munoz - Western Washington University
+* Miguel Garduno Munoz - [Western Washington University](/org/western_washington_university/)
 * victoria Arneson-Saunders - student at university of washington
 * Jacob Vigdor - University of Washington Faculty/COF
 * Sam Ligon - Eastern Washington University Faculty/COF

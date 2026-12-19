@@ -12,6 +12,7 @@
 * [Session Law](S2.SL/)
 
 ## 📰 Articles
+* 12/18/2026 [The Center Square](/org/the_center_square/) - [SCOTUS takes magazine ban case as Washington gun store sees record sales | Washington | thecentersquare.com](https://www.thecentersquare.com/washington/article_231e1eb3-bf21-484e-a95e-f2251cf520a0.html#:~:text=House%20Bill%201163)
 * 12/01/2026 [Washington State Standard](/org/washington_state_standard/) - [WA leaders pray Supreme Court upholds assault weapon bans • Washington State Standard](https://washingtonstatestandard.com/2026/12/01/wa-leaders-pray-supreme-court-upholds-assault-weapon-bans/#:~:text=landmark%20legislation)
 * 09/16/2026 [The Center Square](/org/the_center_square/) - [Washington’s new gun permit system moves ahead as one sheriff calls law ‘insane’ | Washington | thecentersquare.com](https://www.thecentersquare.com/washington/article_d55b5bc1-3796-44f2-a730-aaa57fd4215c.html#:~:text=House%20Bill%201163)
 * 10/31/2025 [Senate Democrats](/org/senate_democrats/) - [Last legislative session, and the next - Sen. Jessica Bateman](https://senatedemocrats.wa.gov/bateman/2025/10/31/last-legislative-session-and-the-next/#:~:text=HB 1163)

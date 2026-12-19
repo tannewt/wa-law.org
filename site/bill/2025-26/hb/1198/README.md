@@ -101,7 +101,7 @@ Testifying:
 * Michael Woody - Visit Seattle
 * Dean Burke - Tacoma Regional Convention & Visitor Bureau and Sports Commission
 * Miriam Battson - Gig Harbor Chamber of Commerce
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * Gary Furr - Ridgefield Living Center
 * Eyman Tim - Political Activist
 * 💵Kelly Campbell - Visitor & Convention Bureau of Thruston County, dba Experience Olympia & Beyond
@@ -490,7 +490,7 @@ Testifying:
 * Tim Stokes - South Puget Sound Community College, State Board for Community and Technical Colleges
 * 💵Ramona Hattendorf - [The Arc of King County](/org/the_arc_of_king_county/)
 * Po Leapai
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * 💵Lisa Daugaard - Purpose Dignity Action (PDA)
 * Carolanne Sanders Lundgren - Purpose Dignity Action (PDA)
 * Nichole Alexander - Purpose Dignity Action (PDA)

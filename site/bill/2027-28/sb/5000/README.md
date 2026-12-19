@@ -6,4 +6,7 @@
 ## Revisions
 * [Original Bill](1/)
 
+## 📰 Articles
+* 12/19/2026 [Senate Democrats](/org/senate_democrats/) - [Before Jan. 11: What I’m bringing to Olympia - Sen. T’wina Nobles](https://senatedemocrats.wa.gov/nobles/2026/12/18/before-jan-11-what-im-bringing-to-olympia/#:~:text=SB%205000)
+
 ## Meetings

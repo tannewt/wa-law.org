@@ -28,7 +28,7 @@ Testifying:
 * 💵Carrie Tellefson - [Regence Blue Shield](/org/regence_blue_shield/)
 * 💵Christine Brewer - [Premera Blue Cross](/org/premera_blue_cross/)
 * Chris Bandoli - National Association of Insurance and Financial Advisors Washington
-* Andrea Davis - Coordinated Care of WA
+* 💵Andrea Davis - Coordinated Care of WA
 * 💵David Foster - Assoc of WA Healthcare Plans
 
 #### 1 ❓ - Other

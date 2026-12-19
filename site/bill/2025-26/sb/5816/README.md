@@ -6,6 +6,9 @@
 ## Revisions
 * [Original Bill](1/)
 
+## 📰 Articles
+* 12/14/2026 [Washington State Standard](/org/washington_state_standard/) - [WA lawmakers tee up legislation for a session that is a month away • Washington State Standard](https://washingtonstatestandard.com/2026/12/14/wa-lawmakers-tee-up-legislation-for-a-session-that-is-a-month-away/#:~:text=the%20Senate%20unanimously)
+
 ## Meetings
 ### Wed 02/18 08:00 AM - Agriculture and Natural Resources (AGNR): SB 5816 Sale of juice grapes
 #### 48 👍 - Pro

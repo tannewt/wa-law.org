@@ -198,7 +198,7 @@ Testifying:
 * 💵Aaron Czyzewski - [Food Lifeline](/org/food_lifeline/)
 * DAVID DEMARCO - EVERETT FIRE DEPARTMENT
 * Jesse Simpson - Housing Development Consortium
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * 💵John Seng - [Spark Northwest](/org/spark_northwest/)
 * Shaylee Stokes - The Energy Project
 * 💵Axel Swanson - Washington State Association of County Engineers

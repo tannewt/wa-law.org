@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+	<channel>
+		<title>SB 5106 - Children benefit pilot prg.</title>
+		<link>https://wa-law.org/bill/2027-28/sb/5106/</link>
+		<description>Updates about SB 5106</description>
+		<language>en-US</language>
+		<lastBuildDate>Sat, 19 Dec 2026 01:09:45 GMT</lastBuildDate>
+		<generator>rfeed v1.1.1</generator>
+		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+		<item>
+			<title>Prefiled for introduction.</title>
+			<description>Prefiled for introduction.</description>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+			<category>official</category>
+			<guid isPermaLink="false">2026-12-15/Prefiled for introduction.</guid>
+		</item>
+		<item>
+			<title>Washington pilot could pay $300 monthly per child to 1,000 families | Washington | thecentersquare.com</title>
+			<description>News article "Washington pilot could pay $300 monthly per child to 1,000 families | Washington | thecentersquare.com" from The Center Square.</description>
+			<pubDate>Wed, 16 Dec 2026 14:15:00 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://www.thecentersquare.com/washington/article_68e0146c-21a6-4192-b9c0-f4b2b9fff1bf.html#:~:text=Senate%20Bill%205106</guid>
+		</item>
+		<item>
+			<title>Before Jan. 11: What I’m bringing to Olympia - Sen. T’wina Nobles</title>
+			<description>News article "Before Jan. 11: What I’m bringing to Olympia - Sen. T’wina Nobles" from Senate Democrats.</description>
+			<pubDate>Sat, 19 Dec 2026 01:09:45 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://senatedemocrats.wa.gov/nobles/2026/12/18/before-jan-11-what-im-bringing-to-olympia/#:~:text=SB%205106</guid>
+		</item>
+	</channel>
+</rss>

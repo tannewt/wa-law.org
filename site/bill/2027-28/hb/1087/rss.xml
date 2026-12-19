@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+	<channel>
+		<title>HB 1087 - Snohomish county/transport.</title>
+		<link>https://wa-law.org/bill/2027-28/hb/1087/</link>
+		<description>Updates about HB 1087</description>
+		<language>en-US</language>
+		<lastBuildDate>Wed, 16 Dec 2026 15:00:25 GMT</lastBuildDate>
+		<generator>rfeed v1.1.1</generator>
+		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+		<item>
+			<title>Prefiled for introduction.</title>
+			<description>Prefiled for introduction.</description>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+			<category>official</category>
+			<guid isPermaLink="false">2026-12-15/Prefiled for introduction.</guid>
+		</item>
+		<item>
+			<title>Liias and Low file bills charting path for Highway 2 trestle replacement - Sen. Marko Liias</title>
+			<description>News article "Liias and Low file bills charting path for Highway 2 trestle replacement - Sen. Marko Liias" from Senate Democrats.</description>
+			<pubDate>Tue, 15 Dec 2026 23:43:27 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://senatedemocrats.wa.gov/liias/2026/12/15/liias-and-low-file-bills-charting-path-for-highway-2-trestle-replacement/#:~:text=companion%20bill</guid>
+		</item>
+		<item>
+			<title>Higher sales tax or tolls? Voters in WA county may face choice to replace old bridge • Washington State Standard</title>
+			<description>News article "Higher sales tax or tolls? Voters in WA county may face choice to replace old bridge • Washington State Standard" from Washington State Standard.</description>
+			<pubDate>Wed, 16 Dec 2026 15:00:25 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://washingtonstatestandard.com/2026/12/16/higher-sales-tax-or-tolls-voters-in-wa-county-may-face-choice-to-replace-old-bridge/#:~:text=pre-filed%20legislation</guid>
+		</item>
+	</channel>
+</rss>

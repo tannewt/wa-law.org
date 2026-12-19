@@ -17,7 +17,7 @@
 Testifying:
 * 💵Simone Boe - [Washington Education Association](/org/washington_education_association/)
 * Chris Mulick - Washington State University
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * Beth Ebel - University of Washington Faculty Legislative Rep
 * Matt Altman - Central Washington University Faculty Legislative Rep
 * Sam Ligon - Washington State Council of Faculty; EWU Faculty Legislative Rep.

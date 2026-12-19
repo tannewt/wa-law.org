@@ -10,6 +10,7 @@
 * [Engrossed Second Substitute](S2.E/)
 
 ## 📰 Articles
+* 12/16/2026 [Washington State Standard](/org/washington_state_standard/) - [Compensation fund and arbitration on the table as WA lawmakers try to manage lawsuit payouts • Washington State Standard](https://washingtonstatestandard.com/2026/12/16/compensation-fund-and-arbitration-on-the-table-as-wa-lawmakers-try-to-manage-lawsuit-payouts/#:~:text=arbitration%20process)
 * 11/18/2026 [Washington State Standard](/org/washington_state_standard/) - [What can Washington lawmakers do about record-breaking lawsuit payouts? • Washington State Standard](https://washingtonstatestandard.com/2026/11/18/what-can-washington-lawmakers-do-about-record-breaking-lawsuit-payouts/#:~:text=red%20flag%20for%20trial%20lawyers)
 * 09/21/2026 [MyNorthwest](/org/mynorthwest/) - [Harger: Washington needs $1.3 billion more for lawsuit payouts. That's more than UW gets in state operating support - MyNorthwest.com](https://mynorthwest.com/kiro-opinion/washington-lawsuit-payouts-uw/4278286#:~:text=Senate%20Bill%206239)
 * 09/15/2026 [Washington State Standard](/org/washington_state_standard/) - [WA lawmakers face another $1B decision on lawsuit payouts • Washington State Standard](https://washingtonstatestandard.com/2026/09/15/wa-lawmakers-face-another-1b-decision-on-lawsuit-payouts/#:~:text=the%20bill)

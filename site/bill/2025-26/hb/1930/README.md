@@ -46,4 +46,4 @@ Testifying:
 * Jen Syrowitz - [Conservation Northwest](/org/conservation_northwest/)
 * Ann Prezyna - self
 * 💵Alexei Calambokidis - [Trout Unlimited](/org/trout_unlimited/)
-* Nello Picinich - CCA Washington
+* 💵Nello Picinich - CCA Washington

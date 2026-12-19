@@ -6,4 +6,7 @@
 ## Revisions
 * [Original Bill](1/)
 
+## 📰 Articles
+* 12/18/2026 [The Washington Observer](/org/the_washington_observer/) - [A doozy of a number on tort judgments](https://washingtonobserver.substack.com/p/a-doozy-of-a-number-on-tort-judgments#:~:text=SB%205076)
+
 ## Meetings

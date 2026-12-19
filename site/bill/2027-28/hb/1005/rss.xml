@@ -5,7 +5,7 @@
 		<link>https://wa-law.org/bill/2027-28/hb/1005/</link>
 		<description>Updates about HB 1005</description>
 		<language>en-US</language>
-		<lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 18:00:35 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -14,6 +14,13 @@
 			<pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
 			<category>official</category>
 			<guid isPermaLink="false">2026-12-07/Prefiled for introduction.</guid>
+		</item>
+		<item>
+			<title>Transparency watch: a new approach for the Washington State Standard • Washington State Standard</title>
+			<description>News article "Transparency watch: a new approach for the Washington State Standard • Washington State Standard" from Washington State Standard.</description>
+			<pubDate>Thu, 17 Dec 2026 18:00:35 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://washingtonstatestandard.com/2026/12/17/transparency-watch-a-new-approach-for-the-washington-state-standard/#:~:text=HB%201005</guid>
 		</item>
 	</channel>
 </rss>

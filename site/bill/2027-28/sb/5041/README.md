@@ -6,4 +6,7 @@
 ## Revisions
 * [Original Bill](1/)
 
+## 📰 Articles
+* 12/16/2026 [The Center Square](/org/the_center_square/) - [Amid school funding suit, lawmaker reintroduces bill to cut red tape for districts | Washington | thecentersquare.com](https://www.thecentersquare.com/washington/article_0256483a-0eb8-43b9-b231-fb764dcd9e66.html#:~:text=Senate%20Bill%205041)
+
 ## Meetings

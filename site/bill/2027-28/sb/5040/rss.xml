@@ -5,7 +5,7 @@
 		<link>https://wa-law.org/bill/2027-28/sb/5040/</link>
 		<description>Updates about SB 5040</description>
 		<language>en-US</language>
-		<lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 14:00:33 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -14,6 +14,13 @@
 			<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 			<category>official</category>
 			<guid isPermaLink="false">2026-12-08/Prefiled for introduction.</guid>
+		</item>
+		<item>
+			<title>WA lawmakers tee up legislation for a session that is a month away • Washington State Standard</title>
+			<description>News article "WA lawmakers tee up legislation for a session that is a month away • Washington State Standard" from Washington State Standard.</description>
+			<pubDate>Mon, 14 Dec 2026 14:00:33 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://washingtonstatestandard.com/2026/12/14/wa-lawmakers-tee-up-legislation-for-a-session-that-is-a-month-away/#:~:text=trying%20again</guid>
 		</item>
 	</channel>
 </rss>

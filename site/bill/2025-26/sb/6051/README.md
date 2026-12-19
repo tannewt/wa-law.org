@@ -7,6 +7,7 @@
 * [Original Bill](1/)
 
 ## 📰 Articles
+* 12/16/2026 [The Center Square](/org/the_center_square/) - [Amid school funding suit, lawmaker reintroduces bill to cut red tape for districts | Washington | thecentersquare.com](https://www.thecentersquare.com/washington/article_0256483a-0eb8-43b9-b231-fb764dcd9e66.html#:~:text=SB%206051)
 * 01/26/2026 [Washington St Pta](/org/washington_st_pta/) - [Write your Legislators during Focus on Advocacy Week - WSPTA](https://www.wastatepta.org/write-your-legislators-during-focus-on-advocacy-week/#:~:text=SB%206051)
 * 01/19/2026 [Washington St Pta](/org/washington_st_pta/) - [See you at Focus Day! - WSPTA](https://www.wastatepta.org/see-you-at-focus-day/#:~:text=SB%206051)
 

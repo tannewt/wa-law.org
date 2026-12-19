@@ -22,6 +22,6 @@ Testifying:
 
 #### 640 👎 - Con
 Testifying:
-* Nello Picinich - Coastal Conservation Association
+* 💵Nello Picinich - Coastal Conservation Association
 
 #### 0 ❓ - Other

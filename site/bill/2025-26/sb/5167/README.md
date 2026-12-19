@@ -172,7 +172,7 @@ Testifying:
 Testifying:
 * Bill Lyne - United Faculty of WA/Washington Education Association
 * Tim Eyman - Initiative Activist
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * Kelleigh McMillan
 * Ashley Ramirez - Associated Students of the University Washington Tacoma
 * 💵Nathan Tippmann - Evergreen Geoduck Student Union

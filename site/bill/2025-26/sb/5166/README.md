@@ -87,7 +87,7 @@ Testifying:
 * Stephen Bollens - Washington State University Faculty Senate
 * Chemene Crawford - Everett Community College, State Board for Community and Technical Colleges
 * Chris Bailey - State Board for Community and Technical Colleges
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * Chemene Crawford - Everett Community College
 * 💵Richard Burton - AFT Washington
 * Jaeney Hoene - AFT-WA

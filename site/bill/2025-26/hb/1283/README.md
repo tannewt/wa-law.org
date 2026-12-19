@@ -13,9 +13,9 @@
 ### Mon 01/27 04:00 PM - Transportation (TR): HB 1283 Certificates of title
 #### 9 👍 - Pro
 Testifying:
-* Cherie Adams - Vehicle Subagents of Tomorrow Association
-* Chet Baldwin - Vehicle Subagents of Tomorrow Association
-* Jena Beauchene - Vehicle Subagents of Tomorrow Association
+* Cherie Adams - [Vehicle Subagents of Tomorrow Association](/org/vehicle_subagents_of_tomorrow_association/)
+* Chet Baldwin - [Vehicle Subagents of Tomorrow Association](/org/vehicle_subagents_of_tomorrow_association/)
+* Jena Beauchene - [Vehicle Subagents of Tomorrow Association](/org/vehicle_subagents_of_tomorrow_association/)
 * 💵Tony Sermonti - WA State Independent Auto Dealers Assoc.
 
 #### 2 👎 - Con

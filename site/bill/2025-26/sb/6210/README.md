@@ -38,7 +38,7 @@ Testifying:
 
 #### 832 👎 - Con
 Testifying:
-* Andrea Davis - [Coordinated Care](/org/coordinated_care/)
+* 💵Andrea Davis - [Coordinated Care](/org/coordinated_care/)
 * 💵Marissa Ingalls - [Association of Washington Healthcare Plans](/org/association_of_washington_healthcare_plans/)
 
 #### 2 ❓ - Other
@@ -62,7 +62,7 @@ Testifying:
 Testifying:
 * 💵Lisa Thatcher - Washington State Hospital Association
 * 💵Christine Brewer - [Premera Blue Cross](/org/premera_blue_cross/)
-* Andrea Davis - [Coordinated Care](/org/coordinated_care/)
+* 💵Andrea Davis - [Coordinated Care](/org/coordinated_care/)
 * 💵David Foster - Assoc of WA Healthcare Plans
 * 💵Jennifer Muhm - Cambia Health Solutions
 * Chris Bandoli - National Association of Insurance and Financial Advisors Washington

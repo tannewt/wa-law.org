@@ -5,7 +5,7 @@
 		<link>https://wa-law.org/bill/2027-28/sb/5014/</link>
 		<description>Updates about SB 5014</description>
 		<language>en-US</language>
-		<lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+		<lastBuildDate>Sat, 19 Dec 2026 01:09:45 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -14,6 +14,13 @@
 			<pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
 			<category>official</category>
 			<guid isPermaLink="false">2026-12-07/Prefiled for introduction.</guid>
+		</item>
+		<item>
+			<title>Before Jan. 11: What I’m bringing to Olympia - Sen. T’wina Nobles</title>
+			<description>News article "Before Jan. 11: What I’m bringing to Olympia - Sen. T’wina Nobles" from Senate Democrats.</description>
+			<pubDate>Sat, 19 Dec 2026 01:09:45 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://senatedemocrats.wa.gov/nobles/2026/12/18/before-jan-11-what-im-bringing-to-olympia/#:~:text=Senate%20Bill%205014</guid>
 		</item>
 	</channel>
 </rss>

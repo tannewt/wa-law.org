@@ -10,7 +10,7 @@
 ### Fri 01/30 10:30 AM - Agriculture and Natural Resources (AGNR): HB 2131 Sea lion predation donations
 #### 139 👍 - Pro
 Testifying:
-* Nello Picinich - Coastal Conservation Association
+* 💵Nello Picinich - Coastal Conservation Association
 
 #### 349 👎 - Con
 Testifying:

@@ -5,7 +5,7 @@
 		<link>https://wa-law.org/bill/2027-28/sb/5076/</link>
 		<description>Updates about SB 5076</description>
 		<language>en-US</language>
-		<lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+		<lastBuildDate>Fri, 18 Dec 2026 17:30:16 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -14,6 +14,13 @@
 			<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 			<category>official</category>
 			<guid isPermaLink="false">2026-12-10/Prefiled for introduction.</guid>
+		</item>
+		<item>
+			<title>A doozy of a number on tort judgments</title>
+			<description>News article "A doozy of a number on tort judgments" from The Washington Observer.</description>
+			<pubDate>Fri, 18 Dec 2026 17:30:16 GMT</pubDate>
+			<category>news</category>
+			<guid isPermaLink="true">https://washingtonobserver.substack.com/p/a-doozy-of-a-number-on-tort-judgments#:~:text=SB%205076</guid>
 		</item>
 	</channel>
 </rss>

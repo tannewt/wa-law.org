@@ -23,7 +23,7 @@ Testifying:
 Testifying:
 * 💵Carrie Tellefson - [Regence Blue Shield](/org/regence_blue_shield/)
 * 💵Christine Brewer - [Premera Blue Cross](/org/premera_blue_cross/)
-* Andrea Davis - [Coordinated Care](/org/coordinated_care/)
+* 💵Andrea Davis - [Coordinated Care](/org/coordinated_care/)
 * 💵Marissa Ingalls - [Association of Washington Healthcare Plans](/org/association_of_washington_healthcare_plans/)
 
 #### 1 ❓ - Other

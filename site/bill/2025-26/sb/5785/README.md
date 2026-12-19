@@ -132,7 +132,7 @@ Testifying:
 * TaraLyn Fray
 * Angel Badillo - Community for Our Colleges
 * Ryan Wicklund
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * Mathieu Chabaud - UAW 4121
 * Hondo Acosta-Vega - student
 * 💵Michelle Carrillo - ASCWU Liaison

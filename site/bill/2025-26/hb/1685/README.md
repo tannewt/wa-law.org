@@ -39,7 +39,7 @@ Testifying:
 * Cory maxwell
 * Sheila Christy
 * TaraLyn Fray
-* Nello Picinich - CCA Washington
+* 💵Nello Picinich - CCA Washington
 * Anthony Holan
 
 #### 46 ❓ - Other

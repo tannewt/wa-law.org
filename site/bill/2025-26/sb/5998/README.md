@@ -100,7 +100,7 @@ Testifying:
 #### 16 👍 - Pro
 Testifying:
 * 💵Christopher Rosenquist - Associated Students of Western Washington University
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * David Buri - Eastern Washington University
 * Steve DuPont - [Central Washington University](/org/central_washington_university/)
 * Chris Mulick - Washington State University
@@ -356,7 +356,7 @@ Testifying:
 * Steve DuPont - [Central Washington University](/org/central_washington_university/)
 * Dr. Ivan Harrell - Tacoma Community College
 * Nate Humphrey - WA State Board for Community and Technical Colleges
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * 💵Morgan Hickel - [University of Washington](/org/university_of_washington/)
 * Chelsea Kopp - UAW 4591
 * Natalie Wellen - UAW 4121
@@ -507,6 +507,6 @@ Testifying:
 Testifying:
 * Carrie Nyssen - American Lung Association
 * 💵Guillermo Rogel - [Front and Centered](/org/front_and_centered/)
-* Nello Picinich - Coastal Conservation Association
+* 💵Nello Picinich - Coastal Conservation Association
 * 💵Matt Doumit - [Washington Forest Protection Association](/org/washington_forest_protection_association/)
 * Councilmember Kari McVeigh - [San Juan County](/org/san_juan_county/)

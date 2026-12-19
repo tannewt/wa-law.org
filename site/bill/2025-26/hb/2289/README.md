@@ -47,7 +47,7 @@ Testifying:
 * Raymond Malstead
 * 💵Dawn Vyvyan - Yakama Nation
 * Lynette Pettibone - Myself - Dist 49, Midwives Association of Washington State, Washington Association of Birth Centers
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * David Coffey - Recovery Cafe Seattle
 * Kevin Chang - [University of Washington](/org/university_of_washington/)
 * Rashi Gupta - UW Medicine
@@ -333,7 +333,7 @@ Testifying:
 * Kat Lohman - [Legal Counsel for Youth and Children](/org/legal_counsel_for_youth_and_children/)
 * 💵Emily Brice - [Northwest Health Law Advocates](/org/northwest_health_law_advocates/)
 * 💵Vanessa Saavedra - [Northwest Health Law Advocates](/org/northwest_health_law_advocates/)
-* Nello Picinich - Coastal Conservation Association
+* 💵Nello Picinich - Coastal Conservation Association
 * 💵Curtis Steinhauer - [Washington State Association of Counties](/org/washington_state_association_of_counties/)
 * Vanessa Kritzer - [Washington Association of Land Trusts](/org/washington_association_of_land_trusts/)
 * 💵Anna Nepomuceno - [Northwest Harvest](/org/northwest_harvest/)
@@ -448,7 +448,7 @@ Testifying:
 * Kati Durkin - [Washington Federation of State Employees](/org/washington_federation_of_state_employees/)
 * 💵Noah Seidel - Office of Developmental Disabilities Ombuds
 * LaDessa Croucher - [Resolution Washington](/org/resolution_washington/)
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * 💵Radu Smintina - School's Out Washington
 * 💵Seamus Petrie - [Washington Public Employees Association](/org/washington_public_employees_association/)
 * 💵Aaron Czyzewski - [Food Lifeline](/org/food_lifeline/)

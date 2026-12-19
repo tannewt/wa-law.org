@@ -12,7 +12,7 @@
 Testifying:
 * Melissa Beard - Council of Presidents
 * 💵Morgan Hickel - [University of Washington](/org/university_of_washington/)
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * Bill Lyne - United Faculty of Washington State
 * Amy Morrison - Lake WA Institute of Technology
 * Arlen Harris - WA State Board for Community & Technical Colleges

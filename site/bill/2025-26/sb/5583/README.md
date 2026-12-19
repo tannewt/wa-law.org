@@ -32,7 +32,7 @@ Testifying:
 #### 2 ❓ - Other
 Testifying:
 * Daniel Wilson - Backcountry Hunters & Anglers- Washington Chapter
-* Nello Picinich
+* 💵Nello Picinich
 
 ### Tue 02/25 01:30 PM - Ways & Means (WM): SB 5583 Fishing and hunting licenses
 #### 6 👍 - Pro
@@ -41,6 +41,6 @@ Testifying:
 Testifying:
 * TaraLyn Fray
 * Anthony Holan
-* Nello Picinich - Coastal Conservation Association
+* 💵Nello Picinich - Coastal Conservation Association
 
 #### 3 ❓ - Other

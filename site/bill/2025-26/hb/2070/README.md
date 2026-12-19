@@ -15,7 +15,7 @@
 #### 302 👍 - Pro
 Testifying:
 * Faith Pettis - Chair, Board of Trustees, Western Washington University
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * Sabah Randhawa - President, Western Washington University
 * Bill Lyne - United Faculty of Washington State
 * Aspen Cates-Doglio - President, Associated Students of Western Washington University

@@ -19,7 +19,7 @@ Testifying:
 * David Johnson
 * Stuart Ennis
 * john shierman
-* Nello Picinich - CCA Washington
+* 💵Nello Picinich - CCA Washington
 * 💵Heath Heikkila
 
 #### 1 ❓ - Other

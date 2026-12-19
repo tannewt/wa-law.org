@@ -10,7 +10,7 @@
 ### Thu 01/29 01:30 PM - Agriculture, Water, Natural Resources & Parks (AWNP): SB 6241 Steelhead populations
 #### 1541 👍 - Pro
 Testifying:
-* Nello Picinich - Coastal Conservation Association
+* 💵Nello Picinich - Coastal Conservation Association
 * Ryan Swanson
 * Carter Barnes
 * Amanda Fox - Animal Research Initiative

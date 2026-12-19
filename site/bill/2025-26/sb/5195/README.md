@@ -238,7 +238,7 @@ Testifying:
 
 #### 2 ❓ - Other
 Testifying:
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * David Buri - Eastern Washington University
 
 ### Mon 01/13 04:00 PM - Ways & Means (WM): SB 5195: Housing and Human services. (Remote Testimony Available).

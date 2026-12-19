@@ -6,4 +6,7 @@
 ## Revisions
 * [Original Bill](1/)
 
+## 📰 Articles
+* 12/14/2026 [Washington State Standard](/org/washington_state_standard/) - [WA lawmakers tee up legislation for a session that is a month away • Washington State Standard](https://washingtonstatestandard.com/2026/12/14/wa-lawmakers-tee-up-legislation-for-a-session-that-is-a-month-away/#:~:text=Senate%20Bill%205021)
+
 ## Meetings

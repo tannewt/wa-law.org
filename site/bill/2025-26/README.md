@@ -10,7 +10,7 @@
 * [SB 5798](sb/5798) - Property tax 25📰 2169👍 43170👎 161❓ - SWays & Means
 * [SB 5974](sb/5974) - Local law enforcement 38📰 5340👍 30670👎 52❓ - C 258 L 26
 * [HB 1217](hb/1217) - Residential tenants 120📰 17685👍 12044👎 161❓ - C 209 L 25
-* [HB 1163](hb/1163) - Firearm purchase 54📰 3096👍 19787👎 22❓ - C 370 L 25
+* [HB 1163](hb/1163) - Firearm purchase 55📰 3096👍 19787👎 22❓ - C 370 L 25
 * [HB 1921](hb/1921) - Transportation revenue 17📰 239👍 19927👎 57❓ - HTransportation
 * [SB 5855](sb/5855) - Law enf. face coverings 83📰 16230👍 3642👎 52❓ - C 115 L 26
 * [HB 2049](hb/2049) - K-12 education funding 60📰 2226👍 17098👎 64❓ - C 404 L 25
@@ -345,7 +345,7 @@
 * [SB 5463](sb/5463) - Industrial insurance/duties 3📰 422👍 1000👎 3❓ - C 338 L 25
 * [SB 5790](sb/5790) - CTC employee COLAs 13👍 1403👎 0❓ - C 344 L 25
 * [SB 5712](sb/5712) - Industrial stormwater permit 19👍 1381👎 7❓ - SEnvironment, E
-* [SB 6239](sb/6239) - State tort claims 14📰 38👍 1351👎 10❓ - SRules 3
+* [SB 6239](sb/6239) - State tort claims 15📰 38👍 1351👎 10❓ - SRules 3
 * [HB 1514](hb/1514) - Low carbon thermal energy 3📰 781👍 608👎 8❓ - C 263 L 25
 * [SB 6354](sb/6354) - Electric vehicles 6📰 1125👍 269👎 3❓ - C 186 L 26
 * [SB 5310](sb/5310) - Child care subsidy rates 133👍 1240👎 23❓ - SWays & Means
@@ -477,7 +477,7 @@
 * [SB 6309](sb/6309) - High cap. transit permits 5📰 91👍 991👎 2❓ - C 166 L 26
 * [SB 5211](sb/5211) - DD parental caregivers 3📰 1075👍 3👎 5❓ - SWays & Means
 * [HB 1685](hb/1685) - Fish and wildlife governance 5📰 22👍 1011👎 46❓ - HAg&Nr
-* [SB 5395](sb/5395) - Prior authorization/health 10📰 1054👍 22👎 3❓ - C 157 L 26
+* [SB 5395](sb/5395) - Prior authorization/health 11📰 1054👍 22👎 3❓ - C 157 L 26
 * [HB 1390](hb/1390) - Community protection program 4📰 106👍 969👎 3❓ - C 254 L 26
 * [SB 5313](sb/5313) - Rental agreement provisions 4📰 462👍 615👎 1❓ - C 206 L 25
 * [SB 6072](sb/6072) - Veterinarian relationship 345👍 725👎 4❓ - SHealth & Long-
@@ -1125,7 +1125,7 @@
 * [SB 6215](sb/6215) - Fraud prevention/auditor 3📰 250👍 2👎 1❓ - SWays & Means
 * [HB 2361](hb/2361) - Small loans maximum amount 2👍 249👎 1❓ - HRules X
 * [HB 2490](hb/2490) - Ex. medical placement 1📰 42👍 208👎 2❓ - HCommunity Safe
-* [SB 6051](sb/6051) - School district waivers 2📰 241👍 8👎 3❓ - SEL/K-12
+* [SB 6051](sb/6051) - School district waivers 3📰 241👍 8👎 3❓ - SEL/K-12
 * [SB 6084](sb/6084) - Voting more than once 13📰 182👍 69👎 0❓ - C 79 L 26
 * [HB 1568](hb/1568) - Financial aid eligibility 2📰 235👍 14👎 1❓ - HPostsec Ed & W
 * [HB 2323](hb/2323) - Traffic stops/blue envelope 7📰 240👍 10👎 0❓ - C 90 L 26
@@ -1534,7 +1534,7 @@
 * [HB 1936](hb/1936) - Schools/postretirement 96👍 3👎 0❓ - C 284 L 25
 * [HB 2171](hb/2171) - Foster youth 90👍 3👎 6❓ - HEL & Human Svc
 * [SB 5682](sb/5682) - Employment training program 98👍 1👎 0❓ - C 289 L 25
-* [SB 5816](sb/5816) - Sale of juice grapes 97👍 2👎 0❓ - SRules 3
+* [SB 5816](sb/5816) - Sale of juice grapes 1📰 97👍 2👎 0❓ - SRules 3
 * [HB 1130](hb/1130) - Concerning utilization of developmental disabilities waivers. 1📰 95👍 2👎 1❓ - C 212 L 25
 * [HB 1804](hb/1804) - Community solar projects 1📰 79👍 16👎 3❓ - HFinance
 * [SB 5325](sb/5325) - State cactus 1📰 94👍 4👎 0❓ - SRules 3

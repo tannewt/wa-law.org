@@ -157,7 +157,7 @@ Testifying:
 #### 5 👍 - Pro
 Testifying:
 * Steve DuPont - [Central Washington University](/org/central_washington_university/)
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * 💵Christopher Rosenquist - Associated Students of Western Washington University
 * David Buri - Eastern Washington University
 

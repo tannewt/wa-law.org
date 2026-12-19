@@ -93,7 +93,7 @@ Testifying:
 * Steve DuPont - [Central Washington University](/org/central_washington_university/)
 * Eli Lieberman - Washington State Green Bank
 * William Booth - Bow Lake Association of Manfactured Homeowners
-* 💵Nora Selander - Western Washington University
+* 💵Nora Selander - [Western Washington University](/org/western_washington_university/)
 * Superintendent Ingrid Colvard - Washington Association of School Administrators (WASA)
 * Michone Preston - Habitat for Humanity of Washington State
 * Phedra Elliott - Housing Resources Bainbridge
